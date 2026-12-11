@@ -1,0 +1,1 @@
+Python developer with SQL experience. Built a REST API using FastAPI.
